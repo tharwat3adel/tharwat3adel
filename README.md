@@ -1,13 +1,16 @@
 # Hi, I'm Tharwat 👋
 
-I'm an Egyptian creator and indie builder. I make videos about Egyptian stories and civilisation on my **حكاوي** channel, and I build apps for everyday life in Egypt.
+Computer Science student and indie developer from Egypt. I don't just study software — I build and ship real products people actually use.
 
 ## What I'm building
 
-- **Money Radar** — a personal finance app for Egypt: it reads bank / InstaPay / e-wallet SMS, scans receipts, and coaches you about your money in Egyptian Arabic. Built with Flutter, FastAPI and Supabase.
-- **دفتري** — a shop ledger app: stock, sales, purchases, debts and budgets for a small shop.
+- **Money Radar** — an AI-powered personal finance app for Egypt: it reads bank / InstaPay / e-wallet SMS, scans receipts with Gemini Vision, and coaches you about your money in Egyptian Arabic. Full stack: Flutter · FastAPI · Supabase · Gemini AI.
+- **دفتري** — a complete shop ledger app: stock, sales, purchases, debts, expiry alerts and budgets for a small shop, with multi-user accounts and an AI assistant.
 
-## Find me
+## What I do
 
-- YouTube: **@7akawyygg** — حكاوي
-- TikTok: **@7akawyy.gy**
+Full-stack apps — from the idea, to the backend and database, to an app in users' hands. I care about products that solve real, everyday problems in Egypt.
+
+## Stack
+
+Flutter · Python (FastAPI) · Supabase · Gemini AI · GitHub
